@@ -1,0 +1,144 @@
+{
+    "name": "TwilightNavy",
+    "description": "Sunset Gradient Theme",
+    "authors": [
+        {
+            "name": "Custom",
+            "id": "000000000000000000"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": [
+            "#ffe4d1"
+        ],
+        "HEADER_SECONDARY": [
+            "#e8b3a2"
+        ],
+        "TEXT_NORMAL": [
+            "#fff2e8"
+        ],
+        "TEXT_MUTED": [
+            "#c4a7ba"
+        ],
+        "TEXT_DANGER": [
+            "#ff5947"
+        ],
+        "TEXT_LINK": [
+            "#ff8c42"
+        ],
+        "INTERACTIVE_NORMAL": [
+            "#f0b8a3"
+        ],
+        "INTERACTIVE_HOVER": [
+            "#fff5ed"
+        ],
+        "INTERACTIVE_ACTIVE": [
+            "#ff7a3d"
+        ],
+        "INTERACTIVE_MUTED": [
+            "#7a678a"
+        ],
+        "BACKGROUND_PRIMARY": [
+            "#0b13384d"
+        ],
+        "BACKGROUND_SECONDARY": [
+            "#14164559"
+        ],
+        "BACKGROUND_SECONDARY_ALT": [
+            "#24194a66"
+        ],
+        "BACKGROUND_TERTIARY": [
+            "#060a2473"
+        ],
+        "BACKGROUND_ACCENT": [
+            "#ff703d"
+        ],
+        "BACKGROUND_FLOATING": [
+            "#0b1338cc"
+        ],
+        "BACKGROUND_MOBILE_PRIMARY": [
+            "#080f3040"
+        ],
+        "BACKGROUND_MOBILE_SECONDARY": [
+            "#14164559"
+        ],
+        "BACKGROUND_NESTED_FLOATING": [
+            "#1a174799"
+        ],
+        "BACKGROUND_MESSAGE_HOVER": [
+            "#ff703d38"
+        ],
+        "BACKGROUND_MODIFIER_HOVER": [
+            "#ff7a3d3d"
+        ],
+        "BACKGROUND_MODIFIER_SELECTED": [
+            "#ff703d66"
+        ],
+        "BACKGROUND_MODIFIER_ACCENT": [
+            "#ff8c4252"
+        ],
+        "SCROLLBAR_THIN_THUMB": [
+            "#ff703d80"
+        ],
+        "SCROLLBAR_THIN_TRACK": [
+            "transparent"
+        ],
+        "SCROLLBAR_AUTO_THUMB": [
+            "#ff703d"
+        ],
+        "SCROLLBAR_AUTO_TRACK": [
+            "#060a24"
+        ],
+        "KEYBOARD": [
+            "#060a24"
+        ],
+        "CHANNELTEXTAREA_BACKGROUND": [
+            "#2b1229cc"
+        ],
+        "INPUT_BACKGROUND": [
+            "#2b1229cc"
+        ],
+        "CHANNEL_ICON": [
+            "#ff9966"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#e3b6c0"
+        ],
+        "CHAT_BACKGROUND": [
+            "#080e2e26"
+        ]
+    },
+    "rawColors": {
+        "PRIMARY": "#060a24",
+        "PRIMARY_100": "#fff2e8",
+        "PRIMARY_200": "#ebbaaa",
+        "PRIMARY_300": "#ff8552",
+        "PRIMARY_360": "#d9b2bf",
+        "PRIMARY_400": "#c4a7ba",
+        "PRIMARY_500": "#141645",
+        "PRIMARY_600": "#0b1338",
+        "PRIMARY_630": "#141645",
+        "PRIMARY_660": "#24194a",
+        "PRIMARY_700": "#060a24",
+        "PRIMARY_800": "#04071a",
+        "PRIMARY_900": "#030512",
+        "YELLOW_300": "#ffb35c",
+        "BRAND_260": "#ffad66",
+        "BRAND_360": "#ff8c52",
+        "BRAND_500": "#ff703d",
+        "BRAND_560": "#eb5438",
+        "GREEN_360": "#69c98e",
+        "RED_400": "#ff5c5c",
+        "ORANGE_345": "#ff8552",
+        "RED_560": "#d93b3b",
+        "GREEN_345": "#52b87a",
+        "BLUE_345": "#3d63db",
+        "WHITE_500": "#fff5ed"
+    },
+    "background": {
+        "blur": 0,
+        "url": "https://raw.githubusercontent.com/Yulinuntius/TwilightNavy/main/twilight-bg.png",
+        "alpha": 0.9
+    },
+    "spec": 2
+}
