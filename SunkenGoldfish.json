@@ -18,7 +18,7 @@
             "#f2f7f7"
         ],
         "TEXT_MUTED": [
-            "#8ba8b2"
+            "#9bb7c0"
         ],
         "TEXT_DANGER": [
             "#ff5a47"
@@ -39,31 +39,31 @@
             "#4d6b75"
         ],
         "BACKGROUND_PRIMARY": [
-            "#091c2659"
+            "#091c26a6"
         ],
         "BACKGROUND_SECONDARY": [
-            "#0d253066"
+            "#0d2530b3"
         ],
         "BACKGROUND_SECONDARY_ALT": [
-            "#12303d73"
+            "#12303dbf"
         ],
         "BACKGROUND_TERTIARY": [
-            "#05111780"
+            "#051117cc"
         ],
         "BACKGROUND_ACCENT": [
             "#ff6638"
         ],
         "BACKGROUND_FLOATING": [
-            "#091c26d9"
+            "#091c26e6"
         ],
         "BACKGROUND_MOBILE_PRIMARY": [
-            "#07161e4d"
+            "#07161e99"
         ],
         "BACKGROUND_MOBILE_SECONDARY": [
-            "#0d253066"
+            "#0d2530b3"
         ],
         "BACKGROUND_NESTED_FLOATING": [
-            "#0e2733a6"
+            "#0e2733cc"
         ],
         "BACKGROUND_MESSAGE_HOVER": [
             "#ff66382b"
@@ -93,19 +93,19 @@
             "#051117"
         ],
         "CHANNELTEXTAREA_BACKGROUND": [
-            "#081a24cc"
+            "#081a24d9"
         ],
         "INPUT_BACKGROUND": [
-            "#081a24cc"
+            "#081a24d9"
         ],
         "CHANNEL_ICON": [
             "#ff9452"
         ],
         "CHANNELS_DEFAULT": [
-            "#a7c7cf"
+            "#b3d1d9"
         ],
         "CHAT_BACKGROUND": [
-            "#06131a33"
+            "#06131a8c"
         ]
     },
     "rawColors": {
@@ -113,8 +113,8 @@
         "PRIMARY_100": "#f2f7f7",
         "PRIMARY_200": "#c2dce0",
         "PRIMARY_300": "#ff7b47",
-        "PRIMARY_360": "#a7c7cf",
-        "PRIMARY_400": "#8ba8b2",
+        "PRIMARY_360": "#b3d1d9",
+        "PRIMARY_400": "#9bb7c0",
         "PRIMARY_500": "#0d2530",
         "PRIMARY_600": "#091c26",
         "PRIMARY_630": "#0d2530",
@@ -137,8 +137,8 @@
     },
     "background": {
         "blur": 0,
-        "url": "https://github.com/Yulinuntius/TwilightNavy/blob/main/SunkenGoldfish.png",
-        "alpha": 0.85
+        "url": "https://raw.githubusercontent.com/Yulinuntius/TwilightNavy/main/SunkenGoldfish.png",
+        "alpha": 0.55
     },
     "spec": 2
 }
