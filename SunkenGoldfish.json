@@ -1,0 +1,144 @@
+{
+    "name": "SunkenGoldfish",
+    "description": "水中の深いティールブルーの街並みと、黄金の光・金魚の朱色が映えるテーマ",
+    "authors": [
+        {
+            "name": "Custom",
+            "id": "000000000000000000"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": [
+            "#fff3e0"
+        ],
+        "HEADER_SECONDARY": [
+            "#b8d4db"
+        ],
+        "TEXT_NORMAL": [
+            "#f2f7f7"
+        ],
+        "TEXT_MUTED": [
+            "#8ba8b2"
+        ],
+        "TEXT_DANGER": [
+            "#ff5a47"
+        ],
+        "TEXT_LINK": [
+            "#ffb35c"
+        ],
+        "INTERACTIVE_NORMAL": [
+            "#c2dce0"
+        ],
+        "INTERACTIVE_HOVER": [
+            "#ffffff"
+        ],
+        "INTERACTIVE_ACTIVE": [
+            "#ff7b47"
+        ],
+        "INTERACTIVE_MUTED": [
+            "#4d6b75"
+        ],
+        "BACKGROUND_PRIMARY": [
+            "#091c2659"
+        ],
+        "BACKGROUND_SECONDARY": [
+            "#0d253066"
+        ],
+        "BACKGROUND_SECONDARY_ALT": [
+            "#12303d73"
+        ],
+        "BACKGROUND_TERTIARY": [
+            "#05111780"
+        ],
+        "BACKGROUND_ACCENT": [
+            "#ff6638"
+        ],
+        "BACKGROUND_FLOATING": [
+            "#091c26d9"
+        ],
+        "BACKGROUND_MOBILE_PRIMARY": [
+            "#07161e4d"
+        ],
+        "BACKGROUND_MOBILE_SECONDARY": [
+            "#0d253066"
+        ],
+        "BACKGROUND_NESTED_FLOATING": [
+            "#0e2733a6"
+        ],
+        "BACKGROUND_MESSAGE_HOVER": [
+            "#ff66382b"
+        ],
+        "BACKGROUND_MODIFIER_HOVER": [
+            "#ff85472e"
+        ],
+        "BACKGROUND_MODIFIER_SELECTED": [
+            "#ff663859"
+        ],
+        "BACKGROUND_MODIFIER_ACCENT": [
+            "#ffb35c40"
+        ],
+        "SCROLLBAR_THIN_THUMB": [
+            "#ff7b4773"
+        ],
+        "SCROLLBAR_THIN_TRACK": [
+            "transparent"
+        ],
+        "SCROLLBAR_AUTO_THUMB": [
+            "#ff7b47"
+        ],
+        "SCROLLBAR_AUTO_TRACK": [
+            "#051117"
+        ],
+        "KEYBOARD": [
+            "#051117"
+        ],
+        "CHANNELTEXTAREA_BACKGROUND": [
+            "#081a24cc"
+        ],
+        "INPUT_BACKGROUND": [
+            "#081a24cc"
+        ],
+        "CHANNEL_ICON": [
+            "#ff9452"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#a7c7cf"
+        ],
+        "CHAT_BACKGROUND": [
+            "#06131a33"
+        ]
+    },
+    "rawColors": {
+        "PRIMARY": "#051117",
+        "PRIMARY_100": "#f2f7f7",
+        "PRIMARY_200": "#c2dce0",
+        "PRIMARY_300": "#ff7b47",
+        "PRIMARY_360": "#a7c7cf",
+        "PRIMARY_400": "#8ba8b2",
+        "PRIMARY_500": "#0d2530",
+        "PRIMARY_600": "#091c26",
+        "PRIMARY_630": "#0d2530",
+        "PRIMARY_660": "#12303d",
+        "PRIMARY_700": "#051117",
+        "PRIMARY_800": "#030b0f",
+        "PRIMARY_900": "#02070a",
+        "YELLOW_300": "#ffd073",
+        "BRAND_260": "#ffb866",
+        "BRAND_360": "#ff8e47",
+        "BRAND_500": "#ff6638",
+        "BRAND_560": "#e65027",
+        "GREEN_360": "#5cd6a3",
+        "RED_400": "#ff5247",
+        "ORANGE_345": "#ff7b47",
+        "RED_560": "#d9362b",
+        "GREEN_345": "#47bf8d",
+        "BLUE_345": "#3898c2",
+        "WHITE_500": "#fff8f0"
+    },
+    "background": {
+        "blur": 0,
+        "url": "ここにこの画像をGitHub等にアップしたRaw URLを貼り付け",
+        "alpha": 0.85
+    },
+    "spec": 2
+}
