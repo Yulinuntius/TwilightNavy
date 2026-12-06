@@ -39,16 +39,16 @@
             "#4d6b75"
         ],
         "BACKGROUND_PRIMARY": [
-            "#091c26a6"
+            "#091c26d9"
         ],
         "BACKGROUND_SECONDARY": [
-            "#0d2530b3"
+            "#0d2530d9"
         ],
         "BACKGROUND_SECONDARY_ALT": [
-            "#12303dbf"
+            "#12303dd9"
         ],
         "BACKGROUND_TERTIARY": [
-            "#051117cc"
+            "#051117d9"
         ],
         "BACKGROUND_ACCENT": [
             "#ff6638"
@@ -57,13 +57,13 @@
             "#091c26e6"
         ],
         "BACKGROUND_MOBILE_PRIMARY": [
-            "#07161e99"
+            "#07161ed9"
         ],
         "BACKGROUND_MOBILE_SECONDARY": [
-            "#0d2530b3"
+            "#0d2530d9"
         ],
         "BACKGROUND_NESTED_FLOATING": [
-            "#0e2733cc"
+            "#0e2733d9"
         ],
         "BACKGROUND_MESSAGE_HOVER": [
             "#ff66382b"
@@ -105,7 +105,7 @@
             "#b3d1d9"
         ],
         "CHAT_BACKGROUND": [
-            "#06131a8c"
+            "#06131ad9"
         ]
     },
     "rawColors": {
@@ -138,7 +138,7 @@
     "background": {
         "blur": 0,
         "url": "https://raw.githubusercontent.com/Yulinuntius/TwilightNavy/main/SunkenGoldfish.png",
-        "alpha": 0.22
+        "alpha": 0.55
     },
     "spec": 2
 }
