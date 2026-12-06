@@ -138,7 +138,7 @@
     "background": {
         "blur": 0,
         "url": "https://raw.githubusercontent.com/Yulinuntius/TwilightNavy/main/SunkenGoldfish.png",
-        "alpha": 0.55
+        "alpha": 1
     },
     "spec": 2
 }
